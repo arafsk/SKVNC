@@ -1,0 +1,80 @@
+/target
+/build
+/result
+rust/target
+rust/build
+/build/linutil
+
+# Hugo Files
+docs/public/
+docs/.hugo_build.lock
+docs/resources/
+
+# OS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.opencode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.fleet/
+.zed/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Rust build output
+src-tauri/target/
+backend/target/
+relay/target/
+ticket/target/
+
+# Backend database files
+*.db
+*.db-shm
+*.db-wal
+
+# Local bundles
+bundle/
+
+# Agent tooling state (OpenCode / skills CLI)
+.agents/
+skills-lock.json
