@@ -1,0 +1,17 @@
+[package]
+name = "skvnc-host"
+description = "SKVNC host: shares this Linux X11 screen (view-only alpha) over RFB inside TLS 1.3."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+skvnc-proto = { path = "../skvnc-proto" }
+skvnc-auth = { path = "../skvnc-auth" }
+skvnc-transport = { path = "../skvnc-transport" }
+rustls = { version = "=0.23.48", default-features = false, features = ["ring", "std"] }
+rcgen = { version = "=0.13.2", default-features = false, features = ["ring", "pem"] }
+x11rb = "=0.13.2"
+zeroize = "=1.8.2"

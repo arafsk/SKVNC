@@ -1,0 +1,11 @@
+[package]
+name = "skvnc-proto"
+description = "RFB 3.8 wire-format parsing for SKVNC. Pure logic, no I/O."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+zeroize = "=1.8.2"

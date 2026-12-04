@@ -1,0 +1,15 @@
+[package]
+name = "skvnc-transport"
+description = "TLS 1.3 with certificate-fingerprint pinning for SKVNC (rustls, ring)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+rustls = { version = "=0.23.48", default-features = false, features = ["ring", "std"] }
+ring = "=0.17.14"
+
+[dev-dependencies]
+rcgen = { version = "=0.13.2", default-features = false, features = ["ring", "pem"] }

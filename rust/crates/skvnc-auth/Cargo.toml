@@ -1,0 +1,13 @@
+[package]
+name = "skvnc-auth"
+description = "Host password generation, Argon2id verification, and lockout for SKVNC."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+argon2 = "=0.5.3"
+getrandom = "=0.3.4"
+zeroize = "=1.8.2"

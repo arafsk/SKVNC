@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["crates/skvnc-proto", "crates/skvnc-auth", "crates/skvnc-transport", "crates/skvnc-host"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+# Pinned to the toolchain available in the build environment (Rust 1.75).
+# Raise this when the toolchain is upgraded and re-check the dependency pins.
+rust-version = "1.75"
